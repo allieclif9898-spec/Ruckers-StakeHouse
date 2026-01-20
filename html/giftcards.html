@@ -1,0 +1,95 @@
+<!-- 
+  Student Name: Allison Bryant
+  Student ID: 240110Q09M
+  Lesson Number:41878300
+  Email: Alliebedu@gmail.com
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift Cards - Rucker's</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preload" as="image" href="../Images/pexels-fwstudio-33348-129722.jpg">
+
+<style>
+  body {
+    background-image: url("../Images/pexels-fwstudio-33348-129722.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
+
+<style>
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4); /* transparent black overlay */
+    z-index: -1;
+  }
+</style>
+
+</head>
+<body class="giftcard">
+  <header>
+    <h1 class="branding">Rucker's</h1>
+    <div class="phone">(602) 789-5672</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="beerandwine.html">Beer & Wine</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        <li><a href="specials.html">Specials</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="giftcards.html">Gift Cards</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="giftcards">
+  <div class="form-box">
+   <h2 class="gift-heading">Gift Cards</h2>
+    <p class="gift-text">
+     Treat someone special to an unforgettable dining experience. Rucker’s gift cards are ideal for cherished celebrations, refined evenings, and steak lovers with exceptional taste.
+    </p>
+    <p class="gift-text">
+     Available in denominations of $25, $50, $100, or custom amounts. Cards can be picked up in person or mailed to your recipient.
+    </p>
+
+    <form action="#" method="post" class="reservation-form">
+      <label for="recipient">Recipient Name:</label>
+      <input type="text" id="recipient" name="recipient" required>
+
+      <label for="amount">Amount:</label>
+      <select id="amount" name="amount">
+        <option>$25</option>
+        <option>$50</option>
+        <option>$100</option>
+        <option>Custom</option>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Include a personal note..."></textarea>
+
+      <label for="delivery">Delivery Method:</label>
+      <input type="radio" name="delivery" value="pickup" checked> Pickup at Restaurant
+      <input type="radio" name="delivery" value="mail"> Mail to Recipient
+
+      <input type="submit" value="Purchase Gift Card">
+    </form>
+   </div>
+  </main>
+
+  <footer>
+    <p>Contact us: <a href="mailto:staff@ruckers.com">staff@ruckers.com</a></p>
+  </footer>
+
+ </body>
+</html>

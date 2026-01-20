@@ -1,0 +1,62 @@
+<!-- 
+  Student Name: Allison Bryant
+  Student ID: 240110Q09M
+  Lesson Number:41878300
+  Email: Alliebedu@gmail.com
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Rucker's</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preload" as="image" href="../Images/shio-yang-RQYKAv-4F-U-unsplash.jpg">
+
+</head>
+
+
+<style>
+  body {
+    background-image: url("../shio-yang-RQYKAv-4F-U-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
+
+<body class="aboutus">
+  <header>
+    <h1 class="branding">Rucker's</h1>
+    <div class="phone">(602) 789-5672</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="beerandwine.html">Beer & Wine</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        <li><a href="specials.html">Specials</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="giftcards.html">Gift Cards</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2 class="about-heading">About Us</h2>
+    <p class="about-text">
+      Rucker’s Steakhouse was founded in 1975 by Arizona native John Rucker, who had a vision to bring high-quality, locally sourced steak and fine wine to the heart of Scottsdale. 
+      With a rustic, mountain-lodge atmosphere and a commitment to culinary excellence, Rucker’s quickly became a favorite dining spot for locals and tourists alike.
+    </p>
+    <p class="about-text">
+      Over the decades, our family-friendly restaurant has remained a Scottsdale staple. We pride ourselves on our professional waitstaff, relaxed ambiance, and an ever-evolving menu of steaks, regional wines, and signature desserts. Whether you're celebrating a special occasion or enjoying a quiet dinner for two, Rucker’s welcomes you with warmth, tradition, and unforgettable flavor.
+    </p>
+    <img src="../Images/restaurant-interior.jpg" alt="Inside of Rucker's Steakhouse" style="max-width: 100%; margin-top: 20px; border-radius: 10px;">
+  </main>
+  <footer>
+    <p>Contact us: <a href="mailto:staff@ruckers.com">staff@ruckers.com</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+
+<!--
+  Student Name: Allison K. Bryant
+  Student ID: 240110Q09M
+  Email: alliebedu@gmail.com
+  Lesson Number: 40720400
+-->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Styled Portfolio Page</title>
+    <!-- Link to Google Fonts alternatives -->
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Patua+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mstyle.css">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: url('bg.jpg') no-repeat center center fixed;
+        background-size: cover;
+        font-family: 'Anton', sans-serif;
+        color: white;
+        border-top: 5px solid black;
+        border-bottom: 5px solid black;
+      }
+
+      header, footer {
+        background-color: #000;
+        color: #BF9B2E;
+        text-align: center;
+        padding: 20px;
+      }
+
+      h1, h2 {
+        font-family: 'MedievalSharp', cursive;
+        color: #BF9B2E;
+        text-align: center;
+        text-shadow: 1px 1px 5px #000;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 40px auto;
+        background-color: rgba(0, 0, 0, 0.7);
+        padding: 30px;
+        border-radius: 10px;
+      }
+
+      main p {
+        font-family: 'Patua One', sans-serif;
+        color: white;
+        text-shadow: 1px 1px 5px #BF9B2E;
+        line-height: 1.6;
+        font-size: 1.1em;
+        margin: 20px auto;
+        padding: 10px;
+      }
+
+      a {
+        color: #BF9B2E;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: black;
+        background-color: #BF9B2E;
+        padding: 2px 5px;
+        border-radius: 3px;
+        box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+      }
+
+      @media only screen and (max-width: 768px) {
+        main {
+          padding: 15px;
+          margin: 20px;
+        }
+
+        h1, h2 {
+          font-size: 1.8em;
+        }
+
+        main p {
+          font-size: 1em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <h1>Allie Bryant</h1>
+    </header>
+
+    <main>
+      <h2>About Me</h2>
+
+      <p>
+        I'm a passionate digital artist and aspiring graphic designer based in South Carolina. Over the past few years, I've grown my skills through hands-on design work and formal education—including illustrating the book cover for 
+        <a href="https://www.amazon.com/Widow-Rawness-Hope-Healing-ebook/dp/B0B4FL376C" target="_blank"><i>Widow to Widow</i></a>, a published title I'm proud to be part of.
+      </p>
+
+      <p>
+        I've made the Dean’s List during my first three semesters while taking courses in programs such as Adobe Photoshop, Illustrator, InDesign, and currently Dreamweaver. I've also worked on several personal design projects, with my favorite creative tool being Procreate, where I bring most of my ideas to life.
+      </p>
+
+      <p>
+        My dream is to move to Scotland and build a career as a graphic designer or illustrator. I'd also love to take a course in animation someday to further expand my skills. Art and design are more than just interests to me—they’re my future.
+      </p>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Allie Bryant – Unholy Saint Designs</p>
+    </footer>
+
+  </body>
+</html>

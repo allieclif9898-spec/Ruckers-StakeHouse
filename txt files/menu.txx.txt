@@ -1,0 +1,80 @@
+<!-- 
+  Student Name: Allison Bryant
+  Student ID: 240110Q09M
+  Lesson Number:41878300
+  Email: Alliebedu@gmail.com
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rucker's Menu</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preload" as="image" href="../Images/pexels-hasan-kurt-10749578.jpg
+">
+</head>
+<body class="menu">
+  <header>
+    <h1 class="branding">Rucker's</h1>
+    <div class="phone">(602) 789-5672</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="beerandwine.html">Beer & Wine</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        <li><a href="specials.html">Specials</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="giftcards.html">Gift Cards</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="menu">
+    <div class="menu-box">
+      <h2>Our Menu</h2>
+      <p>
+        Explore our premium selection of aged steaks, fresh seafood, and farm-to-table sides.
+        Each dish is crafted with care and served with complimentary house-made bread.
+      </p>
+
+      <ul style="list-style-type: square; max-width: 600px; margin: auto; text-align: left;">
+        <li><strong>Porterhouse Steak</strong> – $38</li>
+        <li><strong>T-Bone Steak</strong> – $34</li>
+        <li><strong>Ribeye Steak</strong> – $36</li>
+        <li><strong>Sirloin Steak</strong> – $28</li>
+        <li><strong>Grilled Chicken Breast</strong> – $22</li>
+        <li><strong>Seared Salmon</strong> – $26</li>
+        <li><strong>Mountain Garden Salad</strong> – $16</li>
+        <li><strong>Bison Burger</strong> – $20</li>
+      </ul>
+
+      <h3 style="margin-top: 40px;">Gallery</h3>
+      <table style="margin: 0 auto; border-spacing: 15px;">
+        <tr>
+          <td><img src="../Images/steak.jpg" alt="Porterhouse Steak" width="200"></td>
+          <td><img src="../Images/chicken-dinner.jpg" alt="Grilled Chicken Dinner" width="200"></td>
+          <td><img src="../Images/fish-dinner.jpg" alt="Seared Salmon Plate" width="200"></td>
+        </tr>
+        <tr>
+          <td><img src="../Images/salad-dinner.jpg" alt="Mountain Garden Salad" width="200"></td>
+          <td><img src="../Images/menu-closeup.jpg" alt="Menu Close-up" width="200"></td>
+          <td><img src="../Images/steak-dinner.jpg" alt="T-Bone Steak Dinner" width="200"></td>
+        </tr>
+      </table>
+
+      <p class="center" style="margin-top: 40px;">
+        View our <a href="beerandwine.html">Beer & Wine</a> list or explore our <a href="desserts.html">Dessert Menu</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Contact us: <a href="mailto:staff@ruckers.com">staff@ruckers.com</a></p>
+  </footer>
+</body>
+</html>
+

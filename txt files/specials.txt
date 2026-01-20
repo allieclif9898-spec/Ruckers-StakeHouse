@@ -1,0 +1,56 @@
+<!-- 
+  Student Name: Allison Bryant
+  Student ID: 240110Q09M
+  Lesson Number:41878300
+  Email: Alliebedu@gmail.com
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Specials - Rucker's</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preload" as="image" href="../Images/pexels-cottonbro-4253320.jpg">
+
+</head>
+<body class="specials">
+  <header>
+    <h1 class="branding">Rucker's</h1>
+    <div class="phone">(602) 789-5672</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="beerandwine.html">Beer & Wine</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        <li><a href="specials.html">Specials</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="giftcards.html">Gift Cards</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+   <div class="specials-box">
+    <h2>Today's Specials</h2>
+    <p class="center">
+      Our featured dishes are available today only. These meals showcase the freshest ingredients and offer limited-time pricing!
+    </p>
+
+    <ul style="max-width: 600px; margin: auto; text-align: left; list-style-type: disc;">
+      <li><strong>Tomahawk Ribeye with Truffle Butter</strong> – $45<br><em>Served with garlic mashed potatoes and grilled asparagus</em></li>
+      <li><strong>Grilled Chicken Caprese</strong> – $24<br><em>Fresh mozzarella, heirloom tomatoes, and balsamic glaze</em></li>
+      <li><strong>Blackened Salmon with Mango Salsa</strong> – $27<br><em>Over cilantro-lime rice and seasonal vegetables</em></li>
+      <li><strong>Strawberry Spinach Salad</strong> – $18<br><em>Tossed with candied pecans, feta, and raspberry vinaigrette</em></li>
+    </ul>
+
+    <img src="../Images/menu.jpg" alt="Daily specials board" style="max-width: 100%; margin-top: 30px; border-radius: 10px;">
+   </div>
+  </main>
+  <footer>
+    <p>Contact us: <a href="mailto:staff@ruckers.com">staff@ruckers.com</a></p>
+  </footer>
+</body>
+</html>

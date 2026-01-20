@@ -1,0 +1,597 @@
+<!-- 
+  Student Name: Allison K. Bryant
+  Student ID: 240110Q09M
+  Lession Number:4187300
+  Email: Alliebedu@gmail.com
+-->
+
+/* styles.css for Rucker's Steakhouse */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Global image styling */
+img {
+  border-radius: 9px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+/* Header & Navigation */
+header {
+  background: linear-gradient(to right, #2e2e2e, #1c1c1c);
+  color: white;
+  padding: 9px;
+  position: relative;
+  text-align: right;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+
+}
+.branding {
+  font-size: 4.5em;
+  text-align: right
+}
+.phone {
+ font-size: 2em
+ padding: 10px:
+
+}
+
+header h1 {
+  font-family: 'Georgia', serif; /* Classier serif font */
+  font-size: 5em;
+  color: #ff0000;
+  margin: 0;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  text-transform: uppercase;
+  transition: transform 0.3s ease;
+
+}
+
+.phone {
+  position: absolute;
+  top: 10px;
+  right: 30px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 20px 0 0;
+  background-color: #444;
+  overflow: hidden;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+/* Main content layout */
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+.center {
+  text-align: center;
+}
+
+.welcome {
+  margin-top: 10px;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+/* Form styling */
+form.reservation-form {
+  margin-top: 30px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+form.reservation-form label {
+  display: block;
+  margin-top: 10px;
+  text-align: left;
+}
+
+form.reservation-form input[type="text"],
+form.reservation-form input[type="number"],
+form.reservation-form input[type="tel"],
+form.reservation-form input[type="email"],
+form.reservation-form input[type="submit"],
+form.reservation-form select,
+form.reservation-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+form.reservation-form input[type="submit"] {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Footer styling */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 1em;
+  margin: 0;
+}
+
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ========== Gift Cards ========== */
+body.giftcards {
+  background-image: url("../Images/pexels-fwstudio-33348-129722.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.giftcards::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.gift-heading {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.gift-text {
+  font-size: 1.3em;
+  color: white;
+  text-align: center;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== About Us ========== */
+body.aboutus {
+  background-image: url("../Images/shio-yang-RQYKAv-4F-U-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.aboutus::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.about-heading {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.about-text {
+  font-size: 1.3em;
+  color: white;
+  text-align: center;
+  margin: 15px auto;
+  max-width: 800px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== Desserts Page ========== */
+body.desserts {
+  background-image: url("../Images/pexels-valeriya-827513.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.desserts::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+main.desserts h2 {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+main.desserts p,
+main.desserts li {
+  font-size: 1.3em;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Optional: background box for dessert text */
+.dessert-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 30px auto;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== Menu Page ========== */
+body.menu {
+  background-image: url("../Images/pexels-hasan-kurt-154798938-10749578.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.menu::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+main.menu h2 {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+main.menu p,
+main.menu li {
+  font-size: 1.3em;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+
+.menu-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 30px auto;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== Order Online Page ========== */
+body.order {
+  background-image: url("../Images/pexels-fwstudio-33348-129722.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.order::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* subtle overlay */
+  z-index: -1;
+}
+
+main.order h2 {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+main.order p,
+main.order label {
+  font-size: 1.2em;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.order-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 30px auto;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+form.reservation-form label,
+form.reservation-form input[type="text"],
+form.reservation-form input[type="number"],
+form.reservation-form input[type="tel"],
+form.reservation-form input[type="email"],
+form.reservation-form input[type="submit"],
+form.reservation-form select,
+form.reservation-form textarea,
+form.reservation-form input[type="radio"] {
+  color: black;
+}
+
+/* Match form text to Gift Card styling */
+form.reservation-form label,
+form.reservation-form input,
+form.reservation-form select,
+form.reservation-form textarea {
+  font-size: 1em;
+  color: black;
+  text-shadow: none;
+}
+/* ========== Home Page Background ========== */
+body.home {
+  background-image: url("../Images/restaurant-1102039_1280.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.home::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+body.home h2,
+body.home p,
+body.home label,
+body.home li {
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+body.home a {
+  color: #ffd700;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.home-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* Make form text black on all pages */
+form.reservation-form label,
+form.reservation-form input[type="text"],
+form.reservation-form input[type="number"],
+form.reservation-form input[type="tel"],
+form.reservation-form input[type="email"],
+form.reservation-form input[type="submit"],
+form.reservation-form select,
+form.reservation-form textarea,
+form.reservation-form input[type="radio"] {
+  color: black;
+  font-size: 1em;
+  text-shadow: none;
+}
+
+/* ========== Beer & Wine Page ========== */
+body.beerandwine {
+  background-image: url("../Images/pexels-pixabay-434311.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.beerandwine::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.beer-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 30px auto;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+main.beerandwine h2 {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+main.beerandwine p,
+main.beerandwine li {
+  font-size: 1.3em;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+/* ========== Specials Page ========== */
+body.specials {
+  background-image: url("../Images/pexels-cottonbro-4253320.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+body.specials::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* dark overlay for contrast */
+  z-index: -1;
+}
+
+.specials-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 30px auto;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+main.specials h2 {
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+main.specials p,
+main.specials li {
+  font-size: 1.3em;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+
+
+body {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.1em;
+  line-height: 1.6;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Elegant Typography Enhancements */
+main h2 {
+  font-size: 2.8em;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+main p,
+main li {
+  max-width: 850px;
+  margin: 0 auto 20px auto;
+  line-height: 1.8;
+  font-size: 1.15em;
+}
+
+/* Tagline class */
+.tagline {
+  font-style: italic;
+  font-size: 1.2em;
+  color: #ddd;
+  margin-top: -10px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Decorative divider */
+.divider {
+  width: 60px;
+  height: 3px;
+  background: #ffd700;
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+/* ========== Shared Box Styling for Gift Cards and Order Page ========== */
+.form-box {
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent dark box */
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 40px auto;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
